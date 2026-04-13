@@ -1,0 +1,61 @@
+.ta-wa-float {
+  position: fixed;
+  right: 1.15rem;
+  bottom: 1.15rem;
+  z-index: 90;
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  background: linear-gradient(145deg, #2fe066, #25d366 45%, #1fa855);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 32px rgba(31, 168, 85, 0.45);
+  text-decoration: none;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  transition:
+    transform 0.25s var(--ease-out-expo),
+    box-shadow 0.3s ease;
+  animation: ta-float-soft 4.5s ease-in-out infinite;
+}
+
+.ta-wa-float:hover {
+  transform: scale(1.08) translateY(-3px);
+  box-shadow: 0 14px 40px rgba(31, 168, 85, 0.55);
+}
+
+.ta-wa-float::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: inherit;
+  border: 2px solid rgba(37, 211, 102, 0.35);
+  animation: ta-wa-pulse 2.2s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes ta-wa-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.ta-wa-float svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ta-wa-float::after {
+    display: none;
+  }
+}

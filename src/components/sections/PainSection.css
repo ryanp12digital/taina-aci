@@ -1,0 +1,117 @@
+.ta-section {
+  padding: var(--section-padding-y) 1.35rem;
+  position: relative;
+}
+
+.ta-section--alt {
+  background: linear-gradient(180deg, var(--color-cream-dark) 0%, var(--color-cream) 45%, var(--color-cream) 100%);
+}
+
+.ta-section__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.ta-section__title {
+  text-align: center;
+  max-width: 22ch;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0.65rem;
+  position: relative;
+}
+
+.ta-section__title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 0.85rem auto 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--color-pink), var(--color-green-bright));
+}
+
+.ta-section__lead {
+  text-align: center;
+  max-width: 44ch;
+  margin: 0 auto 2.75rem;
+  color: var(--color-ink-muted);
+  font-size: 1.05rem;
+}
+
+.ta-cards {
+  display: grid;
+  gap: 1.35rem;
+}
+
+@media (min-width: 768px) {
+  .ta-cards--2 {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.ta-card {
+  position: relative;
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 1.65rem 1.5rem 1.5rem;
+  border: 1px solid rgba(28, 34, 30, 0.06);
+  transition:
+    transform 0.35s var(--ease-out-expo),
+    box-shadow 0.35s ease;
+  overflow: hidden;
+}
+
+.ta-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-green-bright), var(--color-blue));
+  opacity: 0.85;
+}
+
+.ta-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.ta-section--alt .ta-card {
+  background: var(--color-white);
+}
+
+.ta-card__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-pink);
+  margin-bottom: 0.5rem;
+}
+
+.ta-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  margin: 0 0 0.85rem;
+  color: var(--color-ink);
+}
+
+.ta-card__body {
+  margin: 0;
+  color: var(--color-ink-muted);
+  line-height: 1.65;
+}
+
+.ta-card__footer {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(28, 34, 30, 0.08);
+  font-weight: 700;
+  color: var(--color-green);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}

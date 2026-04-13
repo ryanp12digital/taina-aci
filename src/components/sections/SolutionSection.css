@@ -1,0 +1,23 @@
+.ta-cards--3 {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .ta-cards--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ta-card__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(42, 143, 92, 0.18), rgba(10, 95, 140, 0.12));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 1.1rem;
+  border: 1px solid rgba(27, 93, 63, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 249, 0.6);
+}

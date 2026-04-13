@@ -1,0 +1,52 @@
+:root {
+  /* Base — calor humano + leitura clínica */
+  --color-cream: #faf8f5;
+  --color-cream-dark: #f2ebe3;
+  --color-white: #fffcf9;
+  --color-ink: #1c221e;
+  --color-ink-muted: rgba(28, 34, 30, 0.72);
+
+  /* PRD evoluído: verde mais profundo, azul safira, rosa editorial */
+  --color-green: #1b5d3f;
+  --color-green-bright: #2a8f5c;
+  --color-green-mid: #1a9b7a;
+  --color-blue: #0a5f8c;
+  --color-blue-soft: rgba(10, 95, 140, 0.12);
+  --color-pink: #b84d6e;
+  --color-pink-soft: rgba(184, 77, 110, 0.14);
+
+  --color-text: var(--color-ink);
+
+  --gradient-hero: linear-gradient(
+    145deg,
+    #0f3d2e 0%,
+    var(--color-green) 38%,
+    var(--color-green-mid) 78%,
+    #157a62 100%
+  );
+  --gradient-hero-mesh: radial-gradient(ellipse 90% 70% at 10% 20%, rgba(255, 252, 249, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 50% at 95% 80%, rgba(26, 155, 122, 0.35) 0%, transparent 50%);
+
+  --font-heading: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+
+  --section-padding-y: 2.75rem;
+  --radius-card: 16px;
+  --radius-card-lg: 22px;
+  --radius-button: 999px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 4px 24px rgba(28, 34, 30, 0.06), 0 1px 3px rgba(28, 34, 30, 0.04);
+  --shadow-card-hover: 0 16px 48px rgba(28, 34, 30, 0.1), 0 4px 12px rgba(27, 93, 63, 0.08);
+  --shadow-button: 0 8px 28px rgba(27, 93, 63, 0.35);
+  --shadow-inset-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.55s;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --section-padding-y: 5.25rem;
+  }
+}

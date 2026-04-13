@@ -1,0 +1,215 @@
+.ta-hero {
+  position: relative;
+  isolation: isolate;
+  padding: calc(4.75rem + var(--section-padding-y)) 1.35rem calc(var(--section-padding-y) + 0.5rem);
+  background: var(--gradient-hero);
+  color: rgba(255, 252, 249, 0.96);
+  overflow: hidden;
+}
+
+.ta-hero__mesh {
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-hero-mesh);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ta-hero__blobs {
+  position: absolute;
+  right: -15%;
+  top: -20%;
+  width: min(90vw, 520px);
+  height: auto;
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ta-hero__blob {
+  animation: ta-float-soft 9s ease-in-out infinite;
+}
+
+.ta-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .ta-hero__inner {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3.5rem;
+    align-items: end;
+  }
+}
+
+.ta-hero__copy > .ta-reveal:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.ta-hero__copy > .ta-reveal:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.ta-hero__copy > .ta-reveal:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.ta-hero__copy > .ta-reveal:nth-child(4) {
+  animation-delay: 0.28s;
+}
+.ta-hero__copy > .ta-reveal:nth-child(5) {
+  animation-delay: 0.34s;
+}
+.ta-hero__copy > .ta-reveal:nth-child(6) {
+  animation-delay: 0.4s;
+}
+
+.ta-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(255, 252, 249, 0.88);
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 252, 249, 0.18);
+  width: fit-content;
+}
+
+.ta-hero__copy h1 {
+  color: #fffcf9;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.15);
+  max-width: 14ch;
+}
+
+@media (min-width: 900px) {
+  .ta-hero__copy h1 {
+    max-width: 12ch;
+  }
+}
+
+.ta-hero__subtitle {
+  font-size: 1.08rem;
+  margin: 0 0 1.35rem;
+  opacity: 0.94;
+  max-width: 38ch;
+  line-height: 1.6;
+}
+
+.ta-hero__list {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.ta-hero__list li {
+  position: relative;
+  padding-left: 1.5rem;
+  opacity: 0.95;
+}
+
+.ta-hero__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 252, 249, 0.95);
+  box-shadow: 0 0 0 3px rgba(255, 252, 249, 0.2);
+}
+
+.ta-hero__keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.65rem;
+}
+
+.ta-hero__keyword {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.4rem 0.85rem;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 252, 249, 0.22);
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(6px);
+}
+
+.ta-hero__cta.ta-btn--primary {
+  background: #fffcf9;
+  color: var(--color-green);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22);
+  border-color: rgba(255, 252, 249, 0.5);
+}
+
+.ta-hero__cta.ta-btn--primary:hover {
+  filter: none;
+  background: #fff;
+  color: #134d32;
+}
+
+.ta-hero__visual {
+  position: relative;
+}
+
+.ta-hero__frame {
+  border-radius: var(--radius-card-lg);
+  padding: 3px;
+  background: linear-gradient(145deg, rgba(255, 252, 249, 0.55), rgba(255, 252, 249, 0.08));
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+}
+
+.ta-hero__placeholder {
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(255, 252, 249, 0.92);
+  border-radius: calc(var(--radius-card-lg) - 3px);
+  background: rgba(0, 0, 0, 0.22);
+  border: 1px dashed rgba(255, 252, 249, 0.35);
+}
+
+.ta-hero__placeholder code {
+  font-size: 0.82em;
+  padding: 0.15em 0.4em;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.ta-hero__caption {
+  margin: 1rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  text-align: center;
+}
+
+@media (min-width: 900px) {
+  .ta-hero__caption {
+    text-align: right;
+  }
+}
+
+.ta-hero__visual.ta-reveal {
+  animation-delay: 0.25s;
+}
